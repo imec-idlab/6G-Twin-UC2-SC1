@@ -62,14 +62,6 @@ The work investigates beam management in reconfigurable intelligent surface (RIS
   - `risElBeams`: RIS elevation angles.
   - `totalComb`: Total beam combinations (6400 by default).
 
-### Raw Simulation Data
-
-- [`ICC26_rawdata1.zip`](./ICC26_rawdata1.zip)
-- [`ICC26_rawdata2.zip`](./ICC26_rawdata2.zip)
-
-These archives contain MATLAB simulation data obtained by the Proposed Alogrithm associated with
-the ICC 2026 study.
-
 ### Implementation Notes
 
 The angular beam configurations are parameterized using the
